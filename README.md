@@ -8,8 +8,8 @@ This repository contains the automated testing suite for the **SwiftTranslator**
 ## 👤 Student Information
 | Field | Details |
 | :--- | :--- |
-| **Name** | Vithana O.V.D.P.D |
-| **Student ID** | IT23630116 |
+| **Name** | Silva S.T.S |
+| **Student ID** | IT23550780 |
 | **Specialization** | Information Technology |
 | **Option Selected** | Option 1 (Singlish to Sinhala) |
 
@@ -36,7 +36,7 @@ Clone this repository to your local machine and install the dependencies:
 
 ###### Clone the repository
 ```bash
-git clone https://github.com/pasindu8/IT3040---IT-Project-Management.git
+git clone https://github.com/thisallll/IT3040-IT-Project-Management-it23550780-.git
 ```
 
 ###### Navigate into the folder
