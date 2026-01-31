@@ -90,6 +90,6 @@ UI Functionality: Verification of the "Clear" button to ensure it properly reset
 ## 📊 Test Execution Report
 Here is the summary of the test execution results:
 
-![Playwright Test Report](./screenshots_report.png)
+![Playwright Test Report](./localhost_9323_ITPM.png)
 
 ---
